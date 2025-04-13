@@ -1,0 +1,148 @@
+paths:
+    /business/signup:
+        post:
+            summary: Create a new business
+            description: Endpoint to create a new business.
+            tags:
+                - Business
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            $ref: "#/components/schemas/BusinessSignupRequest"
+            responses:
+                "201":
+                    description: Business successfully created
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/BusinessSignupResponse"
+    /business/profile:
+        get:
+            summary: Get business profile
+            description: Endpoint to get the profile of a business.
+            tags:
+                - Business
+            responses:
+                "200":
+                    description: Successful operation
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/BusinessProfileResponse"
+    /business/update-password:
+        post:
+            summary: Update business password
+            description: Endpoint to update the password of a business.
+            tags:
+                - Business
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            $ref: "#/components/schemas/UpdatePasswordRequest"
+            responses:
+                "200":
+                    description: Successful operation
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/UpdatePasswordResponse"
+    /business/verify-password:
+        post:
+            summary: Verify business password
+            description: Endpoint to verify the password of a business.
+            tags:
+                - Business
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            $ref: "#/components/schemas/VerifyPasswordRequest"
+            responses:
+                "200":
+                    description: Successful operation
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/VerifyPasswordResponse"
+    /business/update-email:
+        post:
+            summary: Update business email
+            description: Endpoint to update the email of a business.
+            tags:
+                - Business
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            $ref: "#/components/schemas/UpdateEmailRequest"
+            responses:
+                "200":
+                    description: Successful operation
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/UpdateEmailResponse"
+    /business/delete:
+        delete:
+            summary: Delete business
+            description: Endpoint to delete a business.
+            tags:
+                - Business
+            responses:
+                "200":
+                    description: Successful operation
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/DeleteBusinessResponse"
+    /business/update:
+        post:
+            summary: Update business
+            description: Endpoint to update a business.
+            tags:
+                - Business
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            $ref: "#/components/schemas/UpdateBusinessRequest"
+            responses:
+                "200":
+                    description: Successful operation
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/UpdateBusinessResponse"
+    /business/logout:
+        get:
+            summary: Logout business
+            description: Endpoint to logout a business.
+            tags:
+                - Business
+            responses:
+                "200":
+                    description: Successful operation
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/LogoutResponse"
+    /business/logoutall:
+        get:
+            summary: Logout all businesses
+            description: Endpoint to logout all businesses.
+            tags:
+                - Business
+            responses:
+                "200":
+                    description: Successful operation
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/LogoutAllResponse"
